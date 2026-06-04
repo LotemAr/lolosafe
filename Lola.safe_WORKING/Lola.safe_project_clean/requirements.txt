@@ -1,0 +1,5 @@
+# M-TECH Protection — דרישות הספריות
+# התקנה: pip install -r requirements.txt
+
+rsa>=4.9              # הצפנה אסימטרית RSA
+cryptography>=41.0    # AES-GCM להצפנה סימטרית (הצפנה היברידית)
